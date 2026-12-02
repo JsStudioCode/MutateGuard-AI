@@ -1,0 +1,1 @@
+# No third-party dependencies: Python 3.9+ standard library only (3.10+ uses ast.unparse from 3.9).
